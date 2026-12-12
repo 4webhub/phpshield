@@ -1,0 +1,14 @@
+{
+    "153.0.0.0": {
+        "ip": "153.0.0.0",
+        "reason": "Banned via admin panel",
+        "banned_at": 1797095599
+    }
+},
+{
+    "99.27.200.162": {
+        "ip": "99.27.200.162",
+        "reason": "Banned via phpshield",
+        "banned_at": 1797095599
+    }
+}
