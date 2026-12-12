@@ -1,0 +1,15 @@
+# Enable URL rewriting
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    Options +SymLinksIfOwnerMatch
+    # Uncomment and set if superadm is in a subfolder, e.g. /superadm/
+    # RewriteBase /superadm/
+
+    # Serve index.html by default if accessing the folder root
+    DirectoryIndex index.html
+
+    # If the requested resource is NOT a file or directory, route to api.php
+    #RewriteCond %{REQUEST_FILENAME} !-f
+    #RewriteCond %{REQUEST_FILENAME} !-d
+    #RewriteRule ^ api.php [L]
+</IfModule>
