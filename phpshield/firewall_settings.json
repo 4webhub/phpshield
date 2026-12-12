@@ -1,0 +1,9 @@
+{
+    "firewall_status": "enabled",
+    "default_policy": "drop",
+    "block_unusual_requests": true,
+    "firewall_enabled": true,
+    "protection_ip": "127.0.0.1, ::1",
+    "protection_url": "/admin/, /api/, /config/php, /webhook.php",
+    "updated_at": "2026-10-02T13:10:18+01:00"
+}
